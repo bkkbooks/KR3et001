@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3et001/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 易經
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR3et001.xml
+hash: sha256:a846563d83da4e613ba70c5a13959af043dbb7a69d80e815819c48cb0e6bd135

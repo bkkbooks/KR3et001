@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR3et001/T/v1
+canonical_location: https://kanripo.org/bkk/KR3et001/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 易經
+  identifiers:
+    krp: KR3et001
+  tags:
+    kr-categories: KR3et
+  source:
+    repository: tls-texts
+    path: data/tls/KR3et001.xml
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 1, filename: KR3et001_001-T.yaml, hash: 'sha256:a846563d83da4e613ba70c5a13959af043dbb7a69d80e815819c48cb0e6bd135'}
+table_of_contents: []
+hash: sha256:df3e6efb6613a2c4dcda3bb8d2a53ea1db568dbe5a0fd03ae554848820029a20
