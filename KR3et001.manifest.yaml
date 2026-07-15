@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3et001/v1
 canonical_location: https://kanripo.org/bkk/KR3et001/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 易經
   identifiers:
@@ -20,4 +20,4 @@ assets:
     filename: KR3et001_001.yaml
     hash: sha256:a846563d83da4e613ba70c5a13959af043dbb7a69d80e815819c48cb0e6bd135
 table_of_contents: []
-hash: sha256:76a43742d0d394186f9534c30f3576b331871872da1d3cb9474facb732803f20
+hash: sha256:c89fc085fd7f482f0356d4cf101505d5f8e2fd9f96792fa936e458e264083e79
